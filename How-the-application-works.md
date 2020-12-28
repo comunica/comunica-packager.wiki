@@ -8,4 +8,4 @@ After the initial load the application will fetch all the necessary information 
 
 ## Fetching actor parameter data
 
-When adding a new actor the application will fetch parameter data after creation of the respective component. This ensures qualitative user experience by masking the loading of the parameters (which may take some time). Also here a loading indicator when toggling the parameters might be noticeable. See `components/ObjectComponent.vue` under `async mounter()` for the full implementation details.
+When adding a new actor the application will fetch parameter data after creation of the respective component. This ensures qualitative user experience by masking the loading of the parameters (which may take some time). Also here a loading indicator when toggling the parameters might be noticeable. See `components/ObjectComponent.vue` under `async mounted()` for the full implementation details.
